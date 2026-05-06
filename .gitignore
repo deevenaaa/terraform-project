@@ -1,0 +1,9 @@
+# Terraform files to NOT upload (sensitive/unnecessary)
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.pem
+.terraform.lock.hcl
+
+# OPA binary
+opa.exe
